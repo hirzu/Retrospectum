@@ -2,6 +2,6 @@
 Easy to use retrospective tool
 
 # Tech choises
-- Frontend done with vuejs
-- Backend done with python
+- Frontend done with Vue.js
+- Backend done with Java
 - Database of choise is PostgreSQL
